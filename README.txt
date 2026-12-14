@@ -1,19 +1,12 @@
-DIGITAL SEVA HUB — WEBSITE FILES
+SHAADEEP INDIA — MODERN TECH WEBSITE
 
-Files:
-- index.html: complete bilingual (English/Hindi) responsive static website.
+1. Upload index.html to the root of your SHAADEEP-INDIA GitHub repository, replacing the old index.html.
+2. Commit the change to the main branch.
+3. Render should automatically redeploy your Static Site. Wait until its status shows Live, then open your website and refresh.
 
-IMPORTANT FORM SETUP:
-The enquiry form is configured to send submissions to shaadeepindia@gmail.com through FormSubmit.
-On the first test submission, FormSubmit may send an activation email to that inbox. Open that email and confirm/activate the form before expecting enquiries.
-FormSubmit is a third-party service; review its terms and privacy practices before launch. Do not collect sensitive documents, Aadhaar numbers, OTPs, banking credentials or passwords through this basic form.
+The page is a standalone static website. It includes English/Hindi switching, six service categories, official resource links, a callback enquiry form, mobile responsive styling and an independent-portal disclaimer.
 
-PUBLISH ON RENDER:
-1. Upload index.html to the root of your GitHub repository named digital-seva-hub.
-2. In Render choose New + > Static Site.
-3. Connect GitHub and select digital-seva-hub.
-4. Build command: leave blank.
-5. Publish directory: .
-6. Create Static Site.
+IMPORTANT FORM NOTE:
+The callback form uses FormSubmit and sends submissions to shaadeepindia@gmail.com. The first submission may require you to confirm an activation email from FormSubmit. FormSubmit is a third-party form processor; this is not a secure document-upload form. Do not request or submit OTPs, passwords, PINs or sensitive identity documents through it.
 
-This is a starter website, not a complete backend or order-management system. Verify official links and service permissions before advertising or charging for any service.
+Before publishing, test the language switch, links and form. Existing TalkEase files/repository are not part of this package.
