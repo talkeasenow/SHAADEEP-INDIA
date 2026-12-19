@@ -100,25 +100,61 @@ footer{background:#04152d;color:#b8c9dc;padding:35px 0 22px}.footer-top{display:
   </div>
 </section>
 
+
 <section class="assistance" id="assistance">
   <div class="wrap">
-    <div class="section-head"><div class="kicker" data-en="Need a helping hand?" data-hi="क्या आपको मदद चाहिए?">Need a helping hand?</div><h2 data-en="Request a callback" data-hi="कॉल बैक का अनुरोध करें">Request a callback</h2><p data-en="Share your contact details and what you need help with. Our team can call you to discuss the next steps." data-hi="अपना संपर्क विवरण और सहायता की ज़रूरत बताएँ। हमारी टीम आगे की प्रक्रिया पर बात करने के लिए आपको कॉल कर सकती है।">Share your contact details and what you need help with. Our team can call you to discuss the next steps.</p></div>
+    <div class="section-head">
+      <div class="kicker" data-en="Need a helping hand?" data-hi="क्या आपको मदद चाहिए?">Need a helping hand?</div>
+      <h2 data-en="Request a callback" data-hi="कॉल बैक का अनुरोध करें">Request a callback</h2>
+      <p data-en="Share your contact details and what you need help with. Our team can call you to discuss the next steps." data-hi="अपना संपर्क विवरण और सहायता की ज़रूरत बताएँ। हमारी टीम आगे की प्रक्रिया पर बात करने के लिए आपको कॉल कर सकती है।">Share your contact details and what you need help with. Our team can call you to discuss the next steps.</p>
+    </div>
+
     <div class="form-wrap">
       <p class="form-intro" data-en="Please provide accurate details. We will contact you using the mobile number you share." data-hi="कृपया सही जानकारी दें। आपके दिए गए मोबाइल नंबर पर हम आपसे संपर्क करेंगे।">Please provide accurate details. We will contact you using the mobile number you share.</p>
-      <form action="https://formsubmit.co/shaadeepindia@gmail.com" method="POST">
-        <input type="hidden" name="_subject" value="New Shaadeep India callback enquiry">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="true">
+
+      <form action="https://script.google.com/macros/s/AKfycbxVw9zmn7YcPBY5FcM6_CW-oBWcSbz9IpgMupnHXSl-vVrYkNiP0KOKrzyYdEgJZZUsgA/exec" method="POST" target="_blank">
+
         <div class="form-grid">
-          <div class="field"><label for="name" data-en="Your name" data-hi="आपका नाम">Your name</label><input id="name" name="Name" autocomplete="name" required placeholder="Enter your name"></div>
-          <div class="field"><label for="phone" data-en="Mobile number" data-hi="मोबाइल नंबर">Mobile number</label><input id="phone" name="Mobile number" type="tel" inputmode="tel" autocomplete="tel" pattern="[0-9+\-\s]{10,15}" required placeholder="Enter your mobile number"></div>
-          <div class="field"><label for="state" data-en="State" data-hi="राज्य">State</label><input id="state" name="State" placeholder="e.g. Uttar Pradesh"></div>
-          <div class="field"><label for="service" data-en="Service required" data-hi="आवश्यक सेवा">Service required</label><select id="service" name="Service required" required><option value="">Choose a service</option><option>Government schemes</option><option>ID & document guidance</option><option>Railway information</option><option>Income tax assistance</option><option>Financial literacy</option><option>Digital & business services</option><option>Other</option></select></div>
-          <div class="field full"><label for="message" data-en="How can we help? (optional)" data-hi="हम आपकी कैसे मदद कर सकते हैं? (वैकल्पिक)">How can we help? (optional)</label><textarea id="message" name="Message" placeholder="Briefly describe what you need help with"></textarea></div>
+          <div class="field">
+            <label for="name" data-en="Your name" data-hi="आपका नाम">Your name</label>
+            <input id="name" name="name" autocomplete="name" required placeholder="Enter your name">
+          </div>
+
+          <div class="field">
+            <label for="phone" data-en="Mobile number" data-hi="मोबाइल नंबर">Mobile number</label>
+            <input id="phone" name="mobile" type="tel" inputmode="tel" autocomplete="tel" pattern="[0-9+\-\s]{10,15}" required placeholder="Enter your mobile number">
+          </div>
+
+          <div class="field">
+            <label for="state" data-en="State" data-hi="राज्य">State</label>
+            <input id="state" name="state" placeholder="e.g. Uttar Pradesh">
+          </div>
+
+          <div class="field">
+            <label for="service" data-en="Service required" data-hi="आवश्यक सेवा">Service required</label>
+            <select id="service" name="service" required>
+              <option value="">Choose a service</option>
+              <option>Government schemes</option>
+              <option>ID & document guidance</option>
+              <option>Railway information</option>
+              <option>Income tax assistance</option>
+              <option>Financial literacy</option>
+              <option>Digital & business services</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="message" data-en="How can we help? (optional)" data-hi="हम आपकी कैसे मदद कर सकते हैं? (वैकल्पिक)">How can we help? (optional)</label>
+            <textarea id="message" name="message" placeholder="Briefly describe what you need help with"></textarea>
+          </div>
         </div>
+
         <p class="privacy-note" data-en="Do not share Aadhaar OTPs, bank passwords, card PINs or other confidential credentials in this form." data-hi="इस फॉर्म में आधार OTP, बैंक पासवर्ड, कार्ड PIN या अन्य गोपनीय जानकारी साझा न करें।">Do not share Aadhaar OTPs, bank passwords, card PINs or other confidential credentials in this form.</p>
+
         <button class="btn btn-primary form-submit" type="submit" data-en="Submit callback request →" data-hi="कॉल बैक अनुरोध भेजें →">Submit callback request →</button>
-        <p class="fineprint" data-en="We will discuss the service scope and any applicable charges with you before proceeding. Form submissions are processed by FormSubmit and sent to our email." data-hi="आगे बढ़ने से पहले सेवा और लागू शुल्क की जानकारी दी जाएगी। फॉर्म FormSubmit के माध्यम से हमारे ईमेल पर भेजा जाता है।">We will discuss the service scope and any applicable charges with you before proceeding. Form submissions are processed by FormSubmit and sent to our email.</p>
+
+        <p class="fineprint" data-en="Your enquiry will be sent to Shaadeep India. We will contact you on your mobile number." data-hi="आपकी पूछताछ Shaadeep India को भेजी जाएगी। हम आपके मोबाइल नंबर पर संपर्क करेंगे।">Your enquiry will be sent to Shaadeep India. We will contact you on your mobile number.</p>
       </form>
     </div>
   </div>
